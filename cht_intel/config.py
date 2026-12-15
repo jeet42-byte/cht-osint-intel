@@ -127,22 +127,64 @@ DEFAULT_RSS_SOURCES: tuple[RSSSource, ...] = (
         language="en",
     ),
     RSSSource(
-        name="Dhaka Tribune",
-        url="https://www.dhakatribune.com/feed",
-        reliability_tier="established_media",
-        language="en",
-    ),
-    RSSSource(
-        name="BDNews24",
-        url="https://bdnews24.com/rss/rss.xml",
-        reliability_tier="established_media",
-        language="en",
-    ),
-    RSSSource(
         name="Prothom Alo (English)",
         url="https://en.prothomalo.com/feed",
         reliability_tier="established_media",
         language="en",
+    ),
+    RSSSource(
+        name="Prothom Alo (Bengali)",
+        url="https://www.prothomalo.com/feed",
+        reliability_tier="established_media",
+        language="bn",
+    ),
+    RSSSource(
+        name="The Business Standard",
+        url="https://www.tbsnews.net/rss.xml",
+        reliability_tier="established_media",
+        language="en",
+    ),
+    RSSSource(
+        name="JagoNews24 (Bengali)",
+        url="https://www.jagonews24.com/rss/rss.xml",
+        reliability_tier="established_media",
+        language="bn",
+    ),
+    RSSSource(
+        name="Bangladesh Pratidin (Bengali)",
+        url="https://www.bd-pratidin.com/rss.xml",
+        reliability_tier="established_media",
+        language="bn",
+    ),
+    RSSSource(
+        name="IPNewsBD (CHT Regional)",
+        url="https://www.ipnewsbd.com/feed/",
+        reliability_tier="regional_media",
+        language="bn",
+    ),
+    RSSSource(
+        name="Google News CHT (EN)",
+        url="https://news.google.com/rss/search?q=Bandarban+OR+Rangamati+OR+Khagrachhari+OR+%22Chittagong+Hill+Tracts%22&hl=en-BD&gl=BD&ceid=BD:en",
+        reliability_tier="regional_media",
+        language="en",
+    ),
+    RSSSource(
+        name="Google News CHT (BN)",
+        url="https://news.google.com/rss/search?q=%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8+OR+%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF+OR+%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF&hl=bn&gl=BD&ceid=BD:bn",
+        reliability_tier="regional_media",
+        language="bn",
+    ),
+    RSSSource(
+        name="Google News KNF/Ruma/Thanchi (EN)",
+        url="https://news.google.com/rss/search?q=KNF+OR+%22Kuki-Chin%22+OR+Ruma+OR+Thanchi+OR+Rowangchhari&hl=en-BD&gl=BD&ceid=BD:en",
+        reliability_tier="regional_media",
+        language="en",
+    ),
+    RSSSource(
+        name="Google News KNF/Ruma/Thanchi (BN)",
+        url="https://news.google.com/rss/search?q=KNF+OR+%E0%A6%95%E0%A7%81%E0%A6%95%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%A8+OR+%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A6%BE+OR+%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%9A%E0%A6%BF&hl=bn&gl=BD&ceid=BD:bn",
+        reliability_tier="regional_media",
+        language="bn",
     ),
 )
 

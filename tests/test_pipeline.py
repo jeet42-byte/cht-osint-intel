@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+from cht_intel.config import RSSSource
+from cht_intel.connectors.rss import parse_feed_entries
 from cht_intel.db import IntelDatabase
 from cht_intel.pipeline import run_acled_import, run_sample_seed
 
@@ -62,3 +64,29 @@ def test_acled_csv_import(tmp_path: Path) -> None:
     assert ev["district"] == "Bandarban"
     assert ev["location_name"] == "Thanchi"
     assert ev["confidence"] >= 0.9
+
+
+def test_rss_parser_preserves_underlying_publisher() -> None:
+    xml = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0">
+      <channel>
+        <title>Google News CHT</title>
+        <item>
+          <title>Joint forces patrol in Ruma - The Daily Star</title>
+          <link>https://example.org/ruma</link>
+          <pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
+          <description>&lt;p&gt;Security patrol in Ruma.&lt;/p&gt;</description>
+          <source url="https://www.thedailystar.net">The Daily Star</source>
+        </item>
+      </channel>
+    </rss>"""
+    src = RSSSource(
+        name="Google News CHT (EN)",
+        url="https://news.google.com/rss",
+        reliability_tier="regional_media",
+        language="en",
+    )
+    reports = parse_feed_entries(xml, src)
+    assert len(reports) == 1
+    assert reports[0].source_name == "The Daily Star"
+    assert reports[0].summary == "Security patrol in Ruma."
