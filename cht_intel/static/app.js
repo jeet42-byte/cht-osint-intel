@@ -1,7 +1,8 @@
 const state = {
   events: [],
+  allStaticEvents: [],
   selectedId: null,
-  markers: [],
+  staticMode: false,
 };
 
 const map = L.map("map").setView([22.45, 92.15], 8);
@@ -30,7 +31,7 @@ function escapeHtml(text) {
 function showToast(msg) {
   const el = document.getElementById("status-toast");
   el.textContent = msg;
-  setTimeout(() => { if (el.textContent === msg) el.textContent = ""; }, 4000);
+  setTimeout(() => { if (el.textContent === msg) el.textContent = ""; }, 4500);
 }
 
 async function fetchJSON(url, options = {}) {
@@ -42,8 +43,29 @@ async function fetchJSON(url, options = {}) {
   return res.json();
 }
 
+async function detectMode() {
+  try {
+    const res = await fetch("/api/health");
+    state.staticMode = !res.ok;
+  } catch {
+    state.staticMode = true;
+  }
+
+  if (state.staticMode) {
+    ["btn-seed", "btn-ingest", "btn-manual"].forEach((id) => {
+      const btn = document.getElementById(id);
+      if (btn) btn.style.display = "none";
+    });
+    document.getElementById("link-csv").setAttribute("href", "./data/cht_events.csv");
+    document.getElementById("link-geojson").setAttribute("href", "./data/events.geojson");
+    showToast("Static snapshot mode (updated via GitHub Actions)");
+  }
+}
+
 async function loadSummary() {
-  const summary = await fetchJSON("/api/analytics/summary");
+  const summary = state.staticMode
+    ? await fetchJSON("./data/summary.json")
+    : await fetchJSON("/api/analytics/summary");
   document.getElementById("kpi-events").textContent = summary.total_events;
   document.getElementById("kpi-reports").textContent = summary.total_raw_reports;
   document.getElementById("kpi-confidence").textContent = Number(summary.average_confidence).toFixed(2);
@@ -53,23 +75,48 @@ async function loadSummary() {
   document.getElementById("kpi-verified").textContent = verified;
 }
 
+function currentFilters() {
+  return {
+    q: document.getElementById("f-query").value.trim().toLowerCase(),
+    district: document.getElementById("f-district").value,
+    event_type: document.getElementById("f-type").value,
+    status: document.getElementById("f-status").value,
+  };
+}
+
 function currentFilterParams() {
+  const f = currentFilters();
   const params = new URLSearchParams();
-  const q = document.getElementById("f-query").value.trim();
-  const district = document.getElementById("f-district").value;
-  const eventType = document.getElementById("f-type").value;
-  const status = document.getElementById("f-status").value;
-  if (q) params.set("q", q);
-  if (district) params.set("district", district);
-  if (eventType) params.set("event_type", eventType);
-  if (status) params.set("status", status);
+  if (f.q) params.set("q", f.q);
+  if (f.district) params.set("district", f.district);
+  if (f.event_type) params.set("event_type", f.event_type);
+  if (f.status) params.set("status", f.status);
   return params.toString();
 }
 
 async function loadEvents() {
-  const qs = currentFilterParams();
-  const data = await fetchJSON(`/api/events${qs ? `?${qs}` : ""}`);
-  state.events = data.events || [];
+  if (state.staticMode) {
+    if (!state.allStaticEvents.length) {
+      const data = await fetchJSON("./data/events.json");
+      state.allStaticEvents = data.events || [];
+    }
+    const f = currentFilters();
+    state.events = state.allStaticEvents.filter((ev) => {
+      if (f.district && ev.district !== f.district) return false;
+      if (f.event_type && ev.event_type !== f.event_type) return false;
+      if (f.status && ev.status !== f.status) return false;
+      if (f.q) {
+        const hay = `${ev.title} ${ev.summary} ${ev.location_name || ""}`.toLowerCase();
+        if (!hay.includes(f.q)) return false;
+      }
+      return true;
+    });
+  } else {
+    const qs = currentFilterParams();
+    const data = await fetchJSON(`/api/events${qs ? `?${qs}` : ""}`);
+    state.events = data.events || [];
+  }
+
   document.getElementById("event-count").textContent = state.events.length;
   renderMap();
   renderTimeline();
@@ -132,9 +179,12 @@ function renderTimeline() {
 async function selectEvent(eventId) {
   state.selectedId = eventId;
   renderTimeline();
-  const detail = await fetchJSON(`/api/events/${eventId}`);
-  const pane = document.getElementById("detail-pane");
+  const detail = state.staticMode
+    ? state.allStaticEvents.find((e) => e.id === eventId)
+    : await fetchJSON(`/api/events/${eventId}`);
+  if (!detail) return;
 
+  const pane = document.getElementById("detail-pane");
   const sourcesHtml = (detail.sources || [])
     .map(
       (s) => `
@@ -159,6 +209,27 @@ async function selectEvent(eventId) {
         .join("")
     : `<p class="event-meta">No manual analyst reviews recorded yet.</p>`;
 
+  const reviewFormHtml = state.staticMode
+    ? `<p class="event-meta">Analyst review writes require a live FastAPI backend (local or Render/Docker deployment).</p>`
+    : `
+      <form class="review-form" id="review-form">
+        <label>Verification Status
+          <select name="status">
+            <option value="unverified" ${detail.status === "unverified" ? "selected" : ""}>Unverified</option>
+            <option value="corroborated" ${detail.status === "corroborated" ? "selected" : ""}>Corroborated</option>
+            <option value="confirmed" ${detail.status === "confirmed" ? "selected" : ""}>Confirmed</option>
+            <option value="dismissed" ${detail.status === "dismissed" ? "selected" : ""}>Dismissed</option>
+          </select>
+        </label>
+        <label>Analyst Name
+          <input name="reviewer" required placeholder="e.g. Duty Analyst" value="Duty Analyst" />
+        </label>
+        <label>Notes
+          <textarea name="notes" rows="2" placeholder="Corroboration basis or assessment..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Save Review</button>
+      </form>`;
+
   pane.innerHTML = `
     <div>
       <span class="badge status-${escapeHtml(detail.status)}">${escapeHtml(detail.status)}</span>
@@ -179,23 +250,7 @@ async function selectEvent(eventId) {
 
     <div class="detail-section">
       <h4>Analyst Review</h4>
-      <form class="review-form" id="review-form">
-        <label>Verification Status
-          <select name="status">
-            <option value="unverified" ${detail.status === "unverified" ? "selected" : ""}>Unverified</option>
-            <option value="corroborated" ${detail.status === "corroborated" ? "selected" : ""}>Corroborated</option>
-            <option value="confirmed" ${detail.status === "confirmed" ? "selected" : ""}>Confirmed</option>
-            <option value="dismissed" ${detail.status === "dismissed" ? "selected" : ""}>Dismissed</option>
-          </select>
-        </label>
-        <label>Analyst Name
-          <input name="reviewer" required placeholder="e.g. Duty Analyst" value="Duty Analyst" />
-        </label>
-        <label>Notes
-          <textarea name="notes" rows="2" placeholder="Corroboration basis or assessment..."></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary">Save Review</button>
-      </form>
+      ${reviewFormHtml}
     </div>
 
     <div class="detail-section">
@@ -204,22 +259,24 @@ async function selectEvent(eventId) {
     </div>
   `;
 
-  document.getElementById("review-form").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const form = new FormData(e.target);
-    await fetchJSON(`/api/events/${eventId}/review`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        status: form.get("status"),
-        reviewer: form.get("reviewer"),
-        notes: form.get("notes"),
-      }),
+  if (!state.staticMode) {
+    document.getElementById("review-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const form = new FormData(e.target);
+      await fetchJSON(`/api/events/${eventId}/review`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          status: form.get("status"),
+          reviewer: form.get("reviewer"),
+          notes: form.get("notes"),
+        }),
+      });
+      showToast("Review saved.");
+      await refreshAll();
+      await selectEvent(eventId);
     });
-    showToast("Review saved.");
-    await refreshAll();
-    await selectEvent(eventId);
-  });
+  }
 }
 
 async function refreshAll() {
@@ -272,7 +329,8 @@ document.getElementById("manual-form").addEventListener("submit", async (e) => {
 
 const sitrepModal = document.getElementById("sitrep-modal");
 document.getElementById("btn-sitrep").addEventListener("click", async () => {
-  const res = await fetch("/api/export/sitrep");
+  const url = state.staticMode ? "./data/SITREP.md" : "/api/export/sitrep";
+  const res = await fetch(url);
   document.getElementById("sitrep-content").textContent = await res.text();
   sitrepModal.showModal();
 });
@@ -291,4 +349,7 @@ document.getElementById("btn-clear-filters").addEventListener("click", () => {
   loadEvents();
 });
 
-refreshAll();
+(async () => {
+  await detectMode();
+  await refreshAll();
+})();

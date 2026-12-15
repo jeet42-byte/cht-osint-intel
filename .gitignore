@@ -12,7 +12,7 @@ venv/
 *.db
 *.sqlite
 *.sqlite3
-data/
+/data/
 .env
 .env.local
 

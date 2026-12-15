@@ -1,0 +1,1180 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "title": "রাঙামাটির বাঘাইছড়িতে ‘রহস্যজনক’ ড্রোন, হেফাজতে নিয়েছে বিজিবি",
+        "event_type": "security_operation",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-15T20:03:42+00:00",
+        "confidence": 0.96,
+        "source_count": 6,
+        "status": "corroborated",
+        "actors": [
+          "BGB",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9847,
+          23.1193
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "title": "খাগড়াছড়ি সদর হাসপাতালের ব্যবস্থাপনা কমিটির সভা অনুষ্ঠিত",
+        "event_type": "other_security_report",
+        "district": "Khagrachhari",
+        "location_name": "Khagrachhari Sadar",
+        "occurred_at": "2026-12-15T19:42:44+00:00",
+        "confidence": 0.96,
+        "source_count": 6,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "title": "KNF member killed, BGB man injured in Bandarban gunfight - Dhaka Tribune",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-15T16:31:17+00:00",
+        "confidence": 0.84,
+        "source_count": 38,
+        "status": "corroborated",
+        "actors": [
+          "BGB",
+          "ISPR",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "title": "KNF member killed during army operation in Bandarban, says ISPR - bdnews24.com",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-15T16:26:00+00:00",
+        "confidence": 0.84,
+        "source_count": 31,
+        "status": "corroborated",
+        "actors": [
+          "BGB",
+          "ISPR",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.415,
+          22.0525
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "title": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Ruma",
+        "occurred_at": "2026-12-15T16:07:06+00:00",
+        "confidence": 0.96,
+        "source_count": 20,
+        "status": "corroborated",
+        "actors": [
+          "ISPR",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.195,
+          23.165
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "title": "সাজেকে জেএসএস-ইউপিডিএফের মধ্যে গোলাগুলি, আতঙ্কে স্থানীয়রা",
+        "event_type": "armed_clash",
+        "district": "Rangamati",
+        "location_name": "Baghaichhari",
+        "occurred_at": "2026-12-15T15:27:40+00:00",
+        "confidence": 0.8,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": [
+          "UPDF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "title": "ব্যাংক ডাকাতি–হত্যা মামলায় বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন",
+        "event_type": "abduction_extortion",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-15T13:20:14+00:00",
+        "confidence": 0.96,
+        "source_count": 7,
+        "status": "corroborated",
+        "actors": [
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.415,
+          22.0525
+        ]
+      },
+      "properties": {
+        "id": 60,
+        "title": "বান্দরবানের রুমা উপজেলার সীমান্ত এলাকায় যৌথ বাহিনির টহল টিমের সাথে কুকি-চিন গুলিবিনিময় - Daily Tritiya Matra",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Ruma",
+        "occurred_at": "2026-12-15T13:05:56+00:00",
+        "confidence": 0.84,
+        "source_count": 4,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9847,
+          23.1193
+        ]
+      },
+      "properties": {
+        "id": 59,
+        "title": "খাগড়াছড়িতে নিখোঁজ নারীর সন্ধানের দাবিতে সড়ক অবরোধ স্থানীয়দের - bdnews24.com",
+        "event_type": "disruption_blockade",
+        "district": "Khagrachhari",
+        "location_name": "Khagrachhari Sadar",
+        "occurred_at": "2026-12-15T11:50:00+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.195,
+          23.165
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "title": "JSS, UPDF exchange gunfire in Rangamati’s Sajek, police say - bdnews24.com",
+        "event_type": "security_operation",
+        "district": "Rangamati",
+        "location_name": "Baghaichhari",
+        "occurred_at": "2026-12-15T10:14:00+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": [
+          "UPDF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "title": "Bangladesh: Gunfight erupts between joint forces and KNF in Rangamati amid peace talks - The New Indian Express",
+        "event_type": "armed_clash",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-15T10:13:55+00:00",
+        "confidence": 0.84,
+        "source_count": 6,
+        "status": "corroborated",
+        "actors": [
+          "BGB",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.195,
+          23.165
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "title": "JSS, UPDF members exchange fire in Sajek - Jagonews24",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Baghaichhari",
+        "occurred_at": "2026-12-15T09:51:21+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": [
+          "UPDF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "title": "Three granted bail in five cases over KNF links, Bandarban bank robberies - The Business Standard",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-15T09:44:38+00:00",
+        "confidence": 0.84,
+        "source_count": 13,
+        "status": "corroborated",
+        "actors": [
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "title": "Fresh Gunfire Erupts in Rangamati Between JSS and UPDF Members - The Daily Campus",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-15T09:01:33+00:00",
+        "confidence": 0.76,
+        "source_count": 3,
+        "status": "corroborated",
+        "actors": [
+          "KNF",
+          "UPDF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.3833,
+          22.4667
+        ]
+      },
+      "properties": {
+        "id": 58,
+        "title": "রাঙ্গামাটির বিলাইছড়িতে কেএনএফের সঙ্গে সেনাবাহিনী-বিজিবির গোলাগুলি - দ্য ডেইলি স্টার বাংলা",
+        "event_type": "security_operation",
+        "district": "Rangamati",
+        "location_name": "Belaichhari",
+        "occurred_at": "2026-12-15T08:10:19+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "title": "Travel advisory keeps tourists away from Bandarban - Prothom Alo English",
+        "event_type": "official_advisory",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-15T03:51:03+00:00",
+        "confidence": 0.76,
+        "source_count": 3,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9847,
+          23.1193
+        ]
+      },
+      "properties": {
+        "id": 61,
+        "title": "খাগড়াছড়িতে জেএসএস নেতার বড় ভাইকে গুলি করে হত্যা গুলিবিদ্ধ ১ - দৈনিক আজাদী",
+        "event_type": "armed_clash",
+        "district": "Khagrachhari",
+        "location_name": "Khagrachhari Sadar",
+        "occurred_at": "2026-12-15T00:26:00+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "title": "Army chief announces comprehensive joint operation in Bandarban - New Age BD",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-14T17:46:48+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.415,
+          22.0525
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "title": "Exchange of fire reported near Ruma Bazar in Bandarban",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Ruma",
+        "occurred_at": "2026-12-14T17:14:34+00:00",
+        "confidence": 0.8,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": [
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.415,
+          22.0525
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "title": "Joint forces launch combing operation in Ruma following armed clash",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Ruma",
+        "occurred_at": "2026-12-14T17:14:34+00:00",
+        "confidence": 0.72,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": [
+          "BGB",
+          "Bangladesh Army",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9847,
+          23.1193
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "title": "Younger brother of PCJSS leader shot dead in Khagrachhari - Dhaka Tribune",
+        "event_type": "other_security_report",
+        "district": "Khagrachhari",
+        "location_name": "Khagrachhari Sadar",
+        "occurred_at": "2026-12-14T16:13:07+00:00",
+        "confidence": 0.84,
+        "source_count": 5,
+        "status": "corroborated",
+        "actors": [
+          "PCJSS"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "title": "Journalist arrested in pornography case in Rangamati - New Age BD",
+        "event_type": "security_operation",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-14T15:34:55+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "title": "Seven people killed in landslides in Bandarban, Cox’s Bazar - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-14T09:27:52+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "title": "Minister: Bandarban hostages to be rescued through talks - Dhaka Tribune",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-13T19:14:17+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.15,
+          22.9667
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "title": "Late-night blaze destroys shops, homes in Rangamati’s Langadu - Daily Bonik Barta",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Langadu",
+        "occurred_at": "2026-12-13T17:23:01+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.4292,
+          21.7875
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "title": "ISPR statement: security alert and arms recovery in Thanchi",
+        "event_type": "official_advisory",
+        "district": "Bandarban",
+        "location_name": "Thanchi",
+        "occurred_at": "2026-12-13T17:14:34+00:00",
+        "confidence": 0.9,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": [
+          "ISPR"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.195,
+          23.165
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "title": "সাজেক ও বাঘাইছড়িতে পর্যটক ভ্রমণ নিষেধাজ্ঞা ও যান চলাচল বন্ধ",
+        "event_type": "disruption_blockade",
+        "district": "Rangamati",
+        "location_name": "Baghaichhari",
+        "occurred_at": "2026-12-13T17:14:34+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "title": "Home minister vows to avenge killing of army, BGB personnel in Bandarban - Just News BD",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-13T15:27:01+00:00",
+        "confidence": 0.76,
+        "source_count": 3,
+        "status": "corroborated",
+        "actors": [
+          "BGB"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "title": "Fire destroys 22 shops, eight houses in Rangamati - Bangladesh Sangbad Sangstha (BSS)",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-13T07:30:47+00:00",
+        "confidence": 0.76,
+        "source_count": 3,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.3458,
+          22.1764
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "title": "Two contractors abducted for ransom in Rowangchhari, police say",
+        "event_type": "abduction_extortion",
+        "district": "Bandarban",
+        "location_name": "Rowangchhari",
+        "occurred_at": "2026-12-12T17:14:34+00:00",
+        "confidence": 0.72,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "title": "Story of Voayallya High School in Rangamati - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-12T13:47:15+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "title": "Rohingya man held with Yaba in Bandarban - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-12T13:07:00+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2167,
+          22.5
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "title": "Swollen Kaptai lake maroons 200 families in Khagrachhari - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Kaptai",
+        "occurred_at": "2026-12-12T13:07:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.0417,
+          23.225
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "title": "Residents hear bursts of gunfire along Dighinala-Panchhari border in Khagrachhari - bdnews24.com",
+        "event_type": "other_security_report",
+        "district": "Khagrachhari",
+        "location_name": "Dighinala",
+        "occurred_at": "2026-12-12T11:53:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2167,
+          22.5
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "title": "Kaptai Lake’s floating market brings Rangamati to life - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Kaptai",
+        "occurred_at": "2026-12-11T23:35:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "title": "Bandarban Survey Links Perceived Stream Decline to Climate and Land Use - Bioengineer.org",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-11T22:38:41+00:00",
+        "confidence": 0.84,
+        "source_count": 6,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "title": "Rangamati university officers’ association elects new executive committee - The Business Standard",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-11T10:48:53+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 56,
+        "title": "Bandarban Travel Advisory: Tourists Discouraged from Visiting Four Upazilas - https://www.businesstimes-bd.com/",
+        "event_type": "official_advisory",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-11T06:24:56+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.415,
+          22.0525
+        ]
+      },
+      "properties": {
+        "id": 72,
+        "title": "রুমা ও থানচিসহ কয়েকটি পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - প্রথম আলো",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Ruma",
+        "occurred_at": "2026-12-11T05:17:16+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.0417,
+          23.225
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "title": "Section 144 imposed in Dighinala after clashes and market shutdown",
+        "event_type": "disruption_blockade",
+        "district": "Khagrachhari",
+        "location_name": "Dighinala",
+        "occurred_at": "2026-12-10T17:14:34+00:00",
+        "confidence": 0.72,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9847,
+          23.1193
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "title": "Elderly couple burned to death in Khagrachhari fire - The Business Standard",
+        "event_type": "other_security_report",
+        "district": "Khagrachhari",
+        "location_name": "Khagrachhari Sadar",
+        "occurred_at": "2026-12-09T09:10:07+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "title": "Ambush in Rangamati: They are alive - The Daily Star",
+        "event_type": "armed_clash",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-08T21:04:31+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "title": "Two UPDF members held with arms in Rangamati - Dhaka Tribune",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-08T16:57:48+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": [
+          "UPDF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "title": "Four days on, Dhaka races to free three hostages after Bandarban ambush - The Borderlens",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-08T05:33:57+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "title": "Army chief visits Bandarban camp, directs continued operations against armed groups - The Business Standard",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-07T15:15:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "title": "PCCP protests in Rangamati against killing of Army, BGB personnel in Bandarban - The Country Today",
+        "event_type": "security_operation",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-04T19:46:40+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": [
+          "BGB"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "title": "Govt taking necessary steps over Bandarban incident: State minister - The Business Standard",
+        "event_type": "other_security_report",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-04T13:17:25+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 47,
+        "title": "Bandarban attack was a ‘planned killing’: BGB chief - The Daily Star",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-04T08:00:00+00:00",
+        "confidence": 0.76,
+        "source_count": 3,
+        "status": "corroborated",
+        "actors": [
+          "BGB",
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.2184,
+          22.1953
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "title": "KNF gunfight leaves army personnel dead in Bandarban - Dhaka Tribune",
+        "event_type": "armed_clash",
+        "district": "Bandarban",
+        "location_name": "Bandarban Sadar",
+        "occurred_at": "2026-12-03T16:39:17+00:00",
+        "confidence": 0.68,
+        "source_count": 2,
+        "status": "corroborated",
+        "actors": [
+          "KNF"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "title": "The cost of losing traditions in Rangamati - New Age BD",
+        "event_type": "other_security_report",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-12-01T08:00:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.1789,
+          22.6533
+        ]
+      },
+      "properties": {
+        "id": 57,
+        "title": "‘Suspicious drones’ spotted in Rangamati, BGB fires several rounds - New Age BD",
+        "event_type": "security_operation",
+        "district": "Rangamati",
+        "location_name": "Rangamati Sadar",
+        "occurred_at": "2026-11-29T08:00:00+00:00",
+        "confidence": 0.6,
+        "source_count": 1,
+        "status": "unverified",
+        "actors": [
+          "BGB"
+        ]
+      }
+    }
+  ]
+}

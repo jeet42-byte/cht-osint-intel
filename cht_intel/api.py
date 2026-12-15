@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import csv
-import io
 from pathlib import Path
 from typing import Any, Optional
 
@@ -16,9 +14,8 @@ from cht_intel import __version__
 from cht_intel.config import DEFAULT_DB_PATH, PUBLIC_ACTORS
 from cht_intel.connectors.base import RawReport, normalize_timestamp
 from cht_intel.db import IntelDatabase
+from cht_intel.exports import STATIC_DIR, build_csv, build_geojson, build_sitrep
 from cht_intel.pipeline import ingest_reports, run_live_ingestion, run_sample_seed
-
-STATIC_DIR = Path(__file__).resolve().parent / "static"
 
 
 class ReviewRequest(BaseModel):
@@ -148,29 +145,7 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
         status: Optional[str] = None,
     ) -> dict[str, Any]:
         events = database.list_events(district=district or None, status=status or None, limit=500)
-        features = []
-        for ev in events:
-            if ev["lat"] is None or ev["lon"] is None:
-                continue
-            features.append(
-                {
-                    "type": "Feature",
-                    "geometry": {"type": "Point", "coordinates": [ev["lon"], ev["lat"]]},
-                    "properties": {
-                        "id": ev["id"],
-                        "title": ev["title"],
-                        "event_type": ev["event_type"],
-                        "district": ev["district"],
-                        "location_name": ev["location_name"],
-                        "occurred_at": ev["occurred_at"],
-                        "confidence": ev["confidence"],
-                        "source_count": ev["source_count"],
-                        "status": ev["status"],
-                        "actors": ev["actors"],
-                    },
-                }
-            )
-        return {"type": "FeatureCollection", "features": features}
+        return build_geojson(events)
 
     @application.get("/api/export/csv")
     def export_csv(
@@ -178,43 +153,8 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
         status: Optional[str] = None,
     ) -> Response:
         events = database.list_events(district=district or None, status=status or None, limit=500)
-        buf = io.StringIO()
-        writer = csv.writer(buf)
-        writer.writerow(
-            [
-                "id",
-                "occurred_at",
-                "district",
-                "location_name",
-                "lat",
-                "lon",
-                "event_type",
-                "status",
-                "confidence",
-                "source_count",
-                "actors",
-                "title",
-            ]
-        )
-        for ev in events:
-            writer.writerow(
-                [
-                    ev["id"],
-                    ev["occurred_at"],
-                    ev["district"] or "",
-                    ev["location_name"] or "",
-                    ev["lat"] if ev["lat"] is not None else "",
-                    ev["lon"] if ev["lon"] is not None else "",
-                    ev["event_type"],
-                    ev["status"],
-                    ev["confidence"],
-                    ev["source_count"],
-                    "; ".join(ev["actors"]),
-                    ev["title"],
-                ]
-            )
         return Response(
-            content=buf.getvalue(),
+            content=build_csv(events),
             media_type="text/csv; charset=utf-8",
             headers={"Content-Disposition": "attachment; filename=cht_events.csv"},
         )
@@ -223,32 +163,7 @@ def create_app(db_path: Path | str | None = None) -> FastAPI:
     def export_sitrep() -> str:
         summary = database.get_summary_metrics()
         events = database.list_events(limit=50)
-        active = [e for e in events if e["status"] != "dismissed"]
-
-        lines = [
-            "# CHT Regional Situational Report (SITREP)",
-            "",
-            f"- **Total Clustered Events:** {summary['total_events']}",
-            f"- **Total Raw Public Reports:** {summary['total_raw_reports']}",
-            f"- **Average Confidence Score:** {summary['average_confidence']}",
-            "",
-            "## Events by District",
-        ]
-        for row in summary["by_district"]:
-            lines.append(f"- **{row['district']}:** {row['count']}")
-
-        lines.extend(["", "## Recent Incidents (Excludes Dismissed)"])
-        if not active:
-            lines.append("- No active events recorded.")
-        for ev in active[:25]:
-            loc = ev["location_name"] or ev["district"] or "CHT"
-            actors = ", ".join(ev["actors"]) if ev["actors"] else "Unspecified"
-            lines.append(
-                f"- **[{ev['status'].upper()} | {ev['confidence']:.2f} | {ev['source_count']} src]** "
-                f"{ev['occurred_at'][:10]} — *{loc}* ({ev['event_type']}): {ev['title']} "
-                f"[Referenced orgs: {actors}]"
-            )
-        return "\n".join(lines) + "\n"
+        return build_sitrep(summary, events)
 
     if STATIC_DIR.exists():
         application.mount("/", StaticFiles(directory=str(STATIC_DIR), html=True), name="static")

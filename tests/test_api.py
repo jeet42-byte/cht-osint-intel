@@ -5,6 +5,9 @@ from pathlib import Path
 from fastapi.testclient import TestClient
 
 from cht_intel.api import create_app
+from cht_intel.db import IntelDatabase
+from cht_intel.exports import export_static_bundle
+from cht_intel.pipeline import run_sample_seed
 
 
 def test_api_end_to_end(tmp_path: Path) -> None:
@@ -64,3 +67,24 @@ def test_api_end_to_end(tmp_path: Path) -> None:
     sitrep = client.get("/api/export/sitrep")
     assert sitrep.status_code == 200
     assert "# CHT Regional Situational Report (SITREP)" in sitrep.text
+
+
+def test_export_static_bundle(tmp_path: Path) -> None:
+    db = IntelDatabase(tmp_path / "static_test.db")
+    run_sample_seed(db)
+
+    out_dir = tmp_path / "docs"
+    res = export_static_bundle(db, out_dir)
+    assert res["events_exported"] == 6
+    for rel in (
+        "index.html",
+        "app.js",
+        "styles.css",
+        ".nojekyll",
+        "data/summary.json",
+        "data/events.json",
+        "data/events.geojson",
+        "data/cht_events.csv",
+        "data/SITREP.md",
+    ):
+        assert (out_dir / rel).exists(), f"Missing static output {rel}"

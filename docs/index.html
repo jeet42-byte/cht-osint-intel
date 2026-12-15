@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHT OSINT Intel — Regional Situational Awareness</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">OSINT</div>
+      <div>
+        <h1>CHT Situational Awareness Workbench</h1>
+        <p class="subtitle">Event- &amp; Source-Centric Regional Intelligence (Bandarban · Rangamati · Khagrachhari)</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button id="btn-seed" class="btn btn-secondary" title="Load offline sample public reports">Seed Demo</button>
+      <button id="btn-ingest" class="btn btn-primary" title="Fetch live RSS and GDELT public feeds">Run Live Ingest</button>
+      <button id="btn-manual" class="btn btn-secondary">+ Manual Report</button>
+      <a id="link-csv" href="/api/export/csv" class="btn btn-ghost">CSV</a>
+      <a id="link-geojson" href="/api/export/geojson" target="_blank" class="btn btn-ghost">GeoJSON</a>
+      <button id="btn-sitrep" class="btn btn-ghost">SITREP</button>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpi-bar">
+    <div class="kpi-card">
+      <span class="kpi-label">Clustered Events</span>
+      <strong class="kpi-value" id="kpi-events">0</strong>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Public Reports</span>
+      <strong class="kpi-value" id="kpi-reports">0</strong>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Avg Confidence</span>
+      <strong class="kpi-value" id="kpi-confidence">0.00</strong>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Corroborated / Confirmed</span>
+      <strong class="kpi-value" id="kpi-verified">0</strong>
+    </div>
+  </section>
+
+  <section class="filters">
+    <input id="f-query" type="search" placeholder="Search title, summary, or upazila..." />
+    <select id="f-district">
+      <option value="">All Districts</option>
+      <option value="Bandarban">Bandarban</option>
+      <option value="Rangamati">Rangamati</option>
+      <option value="Khagrachhari">Khagrachhari</option>
+    </select>
+    <select id="f-type">
+      <option value="">All Event Types</option>
+      <option value="armed_clash">Armed Clash</option>
+      <option value="abduction_extortion">Abduction / Extortion</option>
+      <option value="security_operation">Security Operation</option>
+      <option value="disruption_blockade">Disruption / Blockade</option>
+      <option value="displacement_humanitarian">Displacement / Humanitarian</option>
+      <option value="official_advisory">Official Advisory</option>
+      <option value="other_security_report">Other Security Report</option>
+    </select>
+    <select id="f-status">
+      <option value="">All Statuses</option>
+      <option value="unverified">Unverified</option>
+      <option value="corroborated">Corroborated</option>
+      <option value="confirmed">Confirmed</option>
+      <option value="dismissed">Dismissed</option>
+    </select>
+    <button id="btn-clear-filters" class="btn btn-ghost">Reset</button>
+  </section>
+
+  <main class="workspace">
+    <section class="panel map-timeline">
+      <div id="map" class="map-box"></div>
+      <div class="timeline-header">
+        <h2>Incident Timeline (<span id="event-count">0</span>)</h2>
+        <span class="toast" id="status-toast"></span>
+      </div>
+      <div class="event-list" id="event-list"></div>
+    </section>
+
+    <aside class="panel detail-pane" id="detail-pane">
+      <div class="empty-detail">
+        <h3>Select an incident</h3>
+        <p>Click any marker or timeline row to inspect source provenance, geolocation, and submit an analyst review.</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Manual Intake Modal -->
+  <dialog id="manual-modal" class="modal">
+    <form id="manual-form" method="dialog">
+      <div class="modal-head">
+        <h3>Log Public Source Report</h3>
+        <button type="button" id="close-manual" class="btn btn-ghost">✕</button>
+      </div>
+      <label>Headline / Title
+        <input name="title" required placeholder="e.g. Road traffic suspended near Ruma Bazar" />
+      </label>
+      <label>Source Name
+        <input name="source_name" required placeholder="e.g. Local Press Bulletin" />
+      </label>
+      <div class="row-2">
+        <label>Source Tier
+          <select name="source_tier">
+            <option value="official">Official</option>
+            <option value="established_media">Established Media</option>
+            <option value="regional_media">Regional Media</option>
+            <option value="analyst_manual" selected>Analyst Manual</option>
+            <option value="social_public">Public Broadcast</option>
+          </select>
+        </label>
+        <label>Language
+          <select name="language">
+            <option value="en">English</option>
+            <option value="bn">Bengali</option>
+          </select>
+        </label>
+      </div>
+      <label>Public Reference URL
+        <input name="url" type="url" required placeholder="https://..." />
+      </label>
+      <label>Summary / Excerpt
+        <textarea name="summary" rows="3" placeholder="Factual summary with location and date..."></textarea>
+      </label>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">Ingest Report</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- SITREP Modal -->
+  <dialog id="sitrep-modal" class="modal modal-wide">
+    <div class="modal-head">
+      <h3>Generated SITREP (Markdown)</h3>
+      <button type="button" id="close-sitrep" class="btn btn-ghost">✕</button>
+    </div>
+    <pre id="sitrep-content" class="sitrep-pre"></pre>
+  </dialog>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="./app.js"></script>
+</body>
+</html>

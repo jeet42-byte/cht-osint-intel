@@ -1,0 +1,128 @@
+{
+  "total_events": 73,
+  "total_raw_reports": 305,
+  "average_confidence": 0.71,
+  "by_district": [
+    {
+      "district": "Bandarban",
+      "count": 25
+    },
+    {
+      "district": "Unspecified",
+      "count": 22
+    },
+    {
+      "district": "Rangamati",
+      "count": 19
+    },
+    {
+      "district": "Khagrachhari",
+      "count": 7
+    }
+  ],
+  "by_type": [
+    {
+      "event_type": "other_security_report",
+      "count": 30
+    },
+    {
+      "event_type": "security_operation",
+      "count": 14
+    },
+    {
+      "event_type": "armed_clash",
+      "count": 13
+    },
+    {
+      "event_type": "abduction_extortion",
+      "count": 8
+    },
+    {
+      "event_type": "official_advisory",
+      "count": 5
+    },
+    {
+      "event_type": "disruption_blockade",
+      "count": 3
+    }
+  ],
+  "by_status": [
+    {
+      "status": "corroborated",
+      "count": 39
+    },
+    {
+      "status": "unverified",
+      "count": 34
+    }
+  ],
+  "recent_runs": [
+    {
+      "id": 6,
+      "connector": "gdelt",
+      "fetched_count": 0,
+      "relevant_count": 0,
+      "created_events": 0,
+      "status": "error",
+      "error_message": "GDELT: Client error '429 Too Many Requests' for url 'https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Chittagong+Hill+Tracts%22+OR+%22Bandarban%22+OR+%22Rangamati%22+OR+%22Khagrachhari%22+OR+%22Ruma%22+OR+%22Thanchi%22+OR+%22Kuki-Chin%22%29&mode=ArtList&maxrecords=50&timespan=7d&format=json&sort=DateDesc'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "started_at": "2026-12-15T17:19:55+00:00",
+      "finished_at": "2026-12-15T17:19:55+00:00"
+    },
+    {
+      "id": 5,
+      "connector": "rss",
+      "fetched_count": 1083,
+      "relevant_count": 352,
+      "created_events": 67,
+      "status": "success",
+      "error_message": "",
+      "started_at": "2026-12-15T17:19:28+00:00",
+      "finished_at": "2026-12-15T17:19:42+00:00"
+    },
+    {
+      "id": 4,
+      "connector": "gdelt",
+      "fetched_count": 0,
+      "relevant_count": 0,
+      "created_events": 0,
+      "status": "error",
+      "error_message": "GDELT: Expecting value: line 1 column 1 (char 0)",
+      "started_at": "2026-12-15T17:14:54+00:00",
+      "finished_at": "2026-12-15T17:14:54+00:00"
+    },
+    {
+      "id": 3,
+      "connector": "rss",
+      "fetched_count": 14,
+      "relevant_count": 0,
+      "created_events": 0,
+      "status": "partial_error",
+      "error_message": "Dhaka Tribune: Client error '404 Not Found' for url 'https://www.dhakatribune.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+      "started_at": "2026-12-15T17:14:41+00:00",
+      "finished_at": "2026-12-15T17:14:42+00:00"
+    },
+    {
+      "id": 2,
+      "connector": "sample_seed",
+      "fetched_count": 7,
+      "relevant_count": 7,
+      "created_events": 0,
+      "status": "success",
+      "error_message": "",
+      "started_at": "2026-12-15T17:14:36+00:00",
+      "finished_at": "2026-12-15T17:14:37+00:00"
+    },
+    {
+      "id": 1,
+      "connector": "sample_seed",
+      "fetched_count": 7,
+      "relevant_count": 7,
+      "created_events": 6,
+      "status": "success",
+      "error_message": "",
+      "started_at": "2026-12-15T17:14:34+00:00",
+      "finished_at": "2026-12-15T17:14:34+00:00"
+    }
+  ],
+  "generated_at": "2026-12-15T17:20:57+00:00"
+}

@@ -6,8 +6,9 @@ import argparse
 import json
 from pathlib import Path
 
-from cht_intel.config import DEFAULT_DB_PATH
+from cht_intel.config import BASE_DIR, DEFAULT_DB_PATH
 from cht_intel.db import IntelDatabase
+from cht_intel.exports import export_static_bundle
 from cht_intel.pipeline import run_acled_import, run_live_ingestion, run_sample_seed
 
 
@@ -31,6 +32,17 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("summary", help="Print JSON summary metrics from the database")
 
+    export_cmd = sub.add_parser(
+        "export-static",
+        help="Export static dashboard and JSON/GeoJSON/CSV/SITREP snapshot",
+    )
+    export_cmd.add_argument(
+        "--out-dir",
+        type=Path,
+        default=BASE_DIR / "docs",
+        help="Output directory for static bundle (default: docs/)",
+    )
+
     args = parser.parse_args(argv)
     db = IntelDatabase(args.db)
 
@@ -45,6 +57,9 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(stats.__dict__, indent=2))
     elif args.command == "summary":
         print(json.dumps(db.get_summary_metrics(), indent=2))
+    elif args.command == "export-static":
+        result = export_static_bundle(db, args.out_dir)
+        print(json.dumps(result, indent=2))
 
     return 0
 

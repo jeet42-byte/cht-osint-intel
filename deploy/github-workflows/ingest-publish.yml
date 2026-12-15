@@ -1,0 +1,48 @@
+name: Scheduled OSINT Ingest & Publish
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore rolling SQLite cache
+        uses: actions/cache@v4
+        with:
+          path: data/cht_intel.db
+          key: cht-intel-db-${{ github.run_id }}
+          restore-keys: |
+            cht-intel-db-
+
+      - name: Run live RSS & GDELT ingestion
+        run: python -m cht_intel.cli ingest
+
+      - name: Export static GitHub Pages snapshot
+        run: python -m cht_intel.cli export-static --out-dir docs
+
+      - name: Commit updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(intel): refresh live CHT OSINT snapshot"
+            git push
+          else
+            echo "No snapshot changes."
+          fi

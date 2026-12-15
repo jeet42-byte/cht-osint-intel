@@ -55,6 +55,12 @@ python -m cht_intel.cli import-acled path\to\acled_cht.csv
 pytest
 ```
 
+## Automated Ingestion & Deployment
+
+- **GitHub Actions (`deploy/github-workflows/ingest-publish.yml`):** Copy to `.github/workflows/` (requires GitHub token `workflow` scope) to run live RSS + GDELT ingestion every 6 hours (`cron: "0 */6 * * *"`) or on manual dispatch, export a static dashboard + JSON/GeoJSON/CSV/SITREP snapshot to `docs/`, and commit updates automatically.
+- **GitHub Pages (Static Snapshot Dashboard):** Make the repository public and enable GitHub Pages from **Branch: `main` / Folder: `/docs`**. The UI automatically switches to static snapshot mode when no FastAPI backend is present.
+- **Render / Docker (Full Live Backend + Analyst Reviews):** Use the included `Dockerfile` or `render.yaml` Blueprint to deploy the interactive FastAPI + SQLite workbench with live ingestion and analyst review writes.
+
 ## Disclaimer
 
 This tool is designed exclusively for lawful, public-source situational awareness, humanitarian/travel risk monitoring, and empirical conflict research. It does not scrape private social media accounts or collect personal data on private individuals.

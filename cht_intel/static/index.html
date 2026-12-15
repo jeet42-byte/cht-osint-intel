@@ -9,7 +9,7 @@
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     crossorigin=""
   />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="topbar">
@@ -24,8 +24,8 @@
       <button id="btn-seed" class="btn btn-secondary" title="Load offline sample public reports">Seed Demo</button>
       <button id="btn-ingest" class="btn btn-primary" title="Fetch live RSS and GDELT public feeds">Run Live Ingest</button>
       <button id="btn-manual" class="btn btn-secondary">+ Manual Report</button>
-      <a href="/api/export/csv" class="btn btn-ghost">CSV</a>
-      <a href="/api/export/geojson" target="_blank" class="btn btn-ghost">GeoJSON</a>
+      <a id="link-csv" href="/api/export/csv" class="btn btn-ghost">CSV</a>
+      <a id="link-geojson" href="/api/export/geojson" target="_blank" class="btn btn-ghost">GeoJSON</a>
       <button id="btn-sitrep" class="btn btn-ghost">SITREP</button>
     </div>
   </header>
@@ -150,6 +150,6 @@
     src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
     crossorigin=""
   ></script>
-  <script src="/app.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>

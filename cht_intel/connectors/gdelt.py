@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import time
+
 import httpx
 
 from cht_intel.connectors.base import RawReport, normalize_timestamp
@@ -31,10 +33,15 @@ def fetch_gdelt_reports(
 
     reports: list[RawReport] = []
     errors: list[str] = []
+    headers = {"User-Agent": "CHT-OSINT-Intel/0.1 (+public-osint-aggregator)"}
 
     try:
-        with httpx.Client(timeout=timeout, follow_redirects=True) as client:
+        with httpx.Client(timeout=timeout, follow_redirects=True, headers=headers) as client:
             resp = client.get(GDELT_DOC_ENDPOINT, params=params)
+            if resp.status_code == 429:
+                retry_after = min(5.0, float(resp.headers.get("Retry-After", "2") or 2))
+                time.sleep(retry_after)
+                resp = client.get(GDELT_DOC_ENDPOINT, params=params)
             resp.raise_for_status()
             payload = resp.json()
 

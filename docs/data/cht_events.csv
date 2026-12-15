@@ -1,0 +1,74 @@
+id,occurred_at,district,location_name,lat,lon,event_type,status,confidence,source_count,actors,title
+9,2026-12-15T20:03:42+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,security_operation,corroborated,0.96,6,BGB; KNF,"রাঙামাটির বাঘাইছড়িতে ‘রহস্যজনক’ ড্রোন, হেফাজতে নিয়েছে বিজিবি"
+10,2026-12-15T19:42:44+00:00,Khagrachhari,Khagrachhari Sadar,23.1193,91.9847,other_security_report,corroborated,0.96,6,,খাগড়াছড়ি সদর হাসপাতালের ব্যবস্থাপনা কমিটির সভা অনুষ্ঠিত
+16,2026-12-15T16:31:17+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,armed_clash,corroborated,0.84,38,BGB; ISPR; KNF,"KNF member killed, BGB man injured in Bandarban gunfight - Dhaka Tribune"
+17,2026-12-15T16:26:00+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,security_operation,corroborated,0.84,31,BGB; ISPR; KNF,"KNF member killed during army operation in Bandarban, says ISPR - bdnews24.com"
+31,2026-12-15T16:10:38+00:00,,,,,security_operation,corroborated,0.84,4,BGB; ISPR; KNF; UPDF,KNF member killed in army operation - Daily Observer
+7,2026-12-15T16:07:06+00:00,Bandarban,Ruma,22.0525,92.415,security_operation,corroborated,0.96,20,ISPR; KNF,"রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
+11,2026-12-15T15:27:40+00:00,Rangamati,Baghaichhari,23.165,92.195,armed_clash,corroborated,0.8,2,UPDF,"সাজেকে জেএসএস-ইউপিডিএফের মধ্যে গোলাগুলি, আতঙ্কে স্থানীয়রা"
+73,2026-12-15T13:31:00+00:00,,,,,official_advisory,unverified,0.6,1,KNF,‘কেএনএফের সাথে আলোচনা দীর্ঘা হলে সরকার বসে থাকবে না’ | KNF Talks | Government Warning - Channel 24
+8,2026-12-15T13:20:14+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,abduction_extortion,corroborated,0.96,7,KNF,ব্যাংক ডাকাতি–হত্যা মামলায় বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন
+60,2026-12-15T13:05:56+00:00,Bandarban,Ruma,22.0525,92.415,armed_clash,corroborated,0.84,4,,বান্দরবানের রুমা উপজেলার সীমান্ত এলাকায় যৌথ বাহিনির টহল টিমের সাথে কুকি-চিন গুলিবিনিময় - Daily Tritiya Matra
+18,2026-12-15T12:24:59+00:00,,,,,armed_clash,corroborated,0.84,6,BGB; ISPR; KNF,Injured BGB member airlifted to Chattogram CMH after gunfight with KNF: ISPR - Prothom Alo English
+59,2026-12-15T11:50:00+00:00,Khagrachhari,Khagrachhari Sadar,23.1193,91.9847,disruption_blockade,corroborated,0.68,2,,খাগড়াছড়িতে নিখোঁজ নারীর সন্ধানের দাবিতে সড়ক অবরোধ স্থানীয়দের - bdnews24.com
+22,2026-12-15T10:14:00+00:00,Rangamati,Baghaichhari,23.165,92.195,security_operation,corroborated,0.68,2,UPDF,"JSS, UPDF exchange gunfire in Rangamati’s Sajek, police say - bdnews24.com"
+13,2026-12-15T10:13:55+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,armed_clash,corroborated,0.84,6,BGB; KNF,Bangladesh: Gunfight erupts between joint forces and KNF in Rangamati amid peace talks - The New Indian Express
+44,2026-12-15T09:51:21+00:00,Rangamati,Baghaichhari,23.165,92.195,other_security_report,unverified,0.6,1,UPDF,"JSS, UPDF members exchange fire in Sajek - Jagonews24"
+15,2026-12-15T09:44:38+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,corroborated,0.84,13,KNF,"Three granted bail in five cases over KNF links, Bandarban bank robberies - The Business Standard"
+36,2026-12-15T09:01:33+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,corroborated,0.76,3,KNF; UPDF,Fresh Gunfire Erupts in Rangamati Between JSS and UPDF Members - The Daily Campus
+58,2026-12-15T08:10:19+00:00,Rangamati,Belaichhari,22.4667,92.3833,security_operation,unverified,0.6,1,,রাঙ্গামাটির বিলাইছড়িতে কেএনএফের সঙ্গে সেনাবাহিনী-বিজিবির গোলাগুলি - দ্য ডেইলি স্টার বাংলা
+62,2026-12-15T05:48:26+00:00,,,,,abduction_extortion,unverified,0.6,1,KNF,"Bawm council says hostage-release talks still ongoing, KNF demands ICRC mediation - The Business Standard"
+12,2026-12-15T04:08:14+00:00,,,,,other_security_report,corroborated,0.84,12,KNF,Bangladesh: Broken Promises In Chittagong Hill Tracts – Analysis - Eurasia Review
+20,2026-12-15T03:51:03+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,official_advisory,corroborated,0.76,3,,Travel advisory keeps tourists away from Bandarban - Prothom Alo English
+61,2026-12-15T00:26:00+00:00,Khagrachhari,Khagrachhari Sadar,23.1193,91.9847,armed_clash,corroborated,0.68,2,,খাগড়াছড়িতে জেএসএস নেতার বড় ভাইকে গুলি করে হত্যা গুলিবিদ্ধ ১ - দৈনিক আজাদী
+35,2026-12-14T18:59:00+00:00,,,,,other_security_report,corroborated,0.84,5,KNF,Why the 1997 peace accord has yet to bring lasting calm at Chittagong Hill Tracts - bdnews24.com
+28,2026-12-14T17:46:48+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,security_operation,unverified,0.6,1,,Army chief announces comprehensive joint operation in Bandarban - New Age BD
+2,2026-12-14T17:14:34+00:00,Bandarban,Ruma,22.0525,92.415,armed_clash,corroborated,0.8,2,KNF,Exchange of fire reported near Ruma Bazar in Bandarban
+1,2026-12-14T17:14:34+00:00,Bandarban,Ruma,22.0525,92.415,security_operation,unverified,0.72,1,BGB; Bangladesh Army; KNF,Joint forces launch combing operation in Ruma following armed clash
+68,2026-12-14T16:22:43+00:00,,,,,abduction_extortion,corroborated,0.76,3,KNF,Red Cross says KNF yet to make direct contact over hostage release - www.daily-sun.com
+26,2026-12-14T16:16:31+00:00,,,,,official_advisory,unverified,0.6,1,,Bangladesh travel warning for the Chittagong Hill Tracts - KarloBag.eu
+24,2026-12-14T16:13:07+00:00,Khagrachhari,Khagrachhari Sadar,23.1193,91.9847,other_security_report,corroborated,0.84,5,PCJSS,Younger brother of PCJSS leader shot dead in Khagrachhari - Dhaka Tribune
+30,2026-12-14T15:34:55+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,security_operation,unverified,0.6,1,,Journalist arrested in pornography case in Rangamati - New Age BD
+32,2026-12-14T09:27:52+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,unverified,0.6,1,,"Seven people killed in landslides in Bandarban, Cox’s Bazar - New Age BD"
+70,2026-12-13T21:30:39+00:00,,,,,armed_clash,unverified,0.6,1,KNF,Kuki-Chin (KNF) attack brings hill tracts complexities to the fore again - Dhaka Tribune
+21,2026-12-13T19:14:17+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,corroborated,0.68,2,,Minister: Bandarban hostages to be rescued through talks - Dhaka Tribune
+45,2026-12-13T17:23:01+00:00,Rangamati,Langadu,22.9667,92.15,other_security_report,unverified,0.6,1,,"Late-night blaze destroys shops, homes in Rangamati’s Langadu - Daily Bonik Barta"
+3,2026-12-13T17:14:34+00:00,Bandarban,Thanchi,21.7875,92.4292,official_advisory,unverified,0.9,1,ISPR,ISPR statement: security alert and arms recovery in Thanchi
+4,2026-12-13T17:14:34+00:00,Rangamati,Baghaichhari,23.165,92.195,disruption_blockade,unverified,0.6,1,,সাজেক ও বাঘাইছড়িতে পর্যটক ভ্রমণ নিষেধাজ্ঞা ও যান চলাচল বন্ধ
+38,2026-12-13T15:27:01+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,security_operation,corroborated,0.76,3,BGB,"Home minister vows to avenge killing of army, BGB personnel in Bandarban - Just News BD"
+41,2026-12-13T14:16:00+00:00,,,,,abduction_extortion,corroborated,0.76,3,KNF,ICRC confirms receipt of KNF letter on hostage release in Bangladesh’s Chittagong Hill Tracts - ANI News
+37,2026-12-13T07:30:47+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,corroborated,0.76,3,,"Fire destroys 22 shops, eight houses in Rangamati - Bangladesh Sangbad Sangstha (BSS)"
+34,2026-12-13T03:41:33+00:00,,,,,other_security_report,corroborated,0.84,4,KNF,Jamaat protests killing of security force member in Chittagong hill tracts - The Business Standard
+63,2026-12-12T19:56:27+00:00,,,,,abduction_extortion,corroborated,0.84,5,BGB; KNF,"KNF halts hostage talks, seeks ICRC mediation - The Daily Star"
+5,2026-12-12T17:14:34+00:00,Bandarban,Rowangchhari,22.1764,92.3458,abduction_extortion,unverified,0.72,1,,"Two contractors abducted for ransom in Rowangchhari, police say"
+25,2026-12-12T13:47:15+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,unverified,0.6,1,,Story of Voayallya High School in Rangamati - New Age BD
+33,2026-12-12T13:19:45+00:00,,,,,other_security_report,corroborated,0.84,5,KNF,State Minister for the Ministry of Land and the Chittagong Hill Tracts (CHT) Affairs Mir Mohammad Helal Uddin - The Business Standard
+23,2026-12-12T13:07:00+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,corroborated,0.68,2,,Rohingya man held with Yaba in Bandarban - New Age BD
+52,2026-12-12T13:07:00+00:00,Rangamati,Kaptai,22.5,92.2167,other_security_report,unverified,0.6,1,,Swollen Kaptai lake maroons 200 families in Khagrachhari - New Age BD
+54,2026-12-12T11:53:00+00:00,Khagrachhari,Dighinala,23.225,92.0417,other_security_report,unverified,0.6,1,,Residents hear bursts of gunfire along Dighinala-Panchhari border in Khagrachhari - bdnews24.com
+19,2026-12-11T23:35:00+00:00,Rangamati,Kaptai,22.5,92.2167,other_security_report,unverified,0.6,1,,Kaptai Lake’s floating market brings Rangamati to life - New Age BD
+14,2026-12-11T22:38:41+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,corroborated,0.84,6,,Bandarban Survey Links Perceived Stream Decline to Climate and Land Use - Bioengineer.org
+66,2026-12-11T16:04:11+00:00,,,,,other_security_report,corroborated,0.84,5,KNF,KNF yet to free three hostages despite reported assurances - The Business Standard
+48,2026-12-11T10:48:53+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,unverified,0.6,1,,Rangamati university officers’ association elects new executive committee - The Business Standard
+67,2026-12-11T09:42:00+00:00,,,,,armed_clash,corroborated,0.68,2,BGB; KNF,"BGB holds prayers for personnel killed in KNF attack, safe release of abductees - New Age BD"
+56,2026-12-11T06:24:56+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,official_advisory,unverified,0.6,1,,Bandarban Travel Advisory: Tourists Discouraged from Visiting Four Upazilas - https://www.businesstimes-bd.com/
+72,2026-12-11T05:17:16+00:00,Bandarban,Ruma,22.0525,92.415,other_security_report,unverified,0.6,1,,রুমা ও থানচিসহ কয়েকটি পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - প্রথম আলো
+6,2026-12-10T17:14:34+00:00,Khagrachhari,Dighinala,23.225,92.0417,disruption_blockade,unverified,0.72,1,,Section 144 imposed in Dighinala after clashes and market shutdown
+69,2026-12-10T08:26:00+00:00,,,,,other_security_report,corroborated,0.84,4,KNF,"Rescue operation continues to free hostages held by KNF, high-level meeting underway - New Age BD"
+65,2026-12-09T20:20:47+00:00,,,,,abduction_extortion,unverified,0.6,1,KNF; BGB,KNF Demands for BGB Hostage Release | KNF sticks to its demands as talks continue - The Daily Star
+39,2026-12-09T09:10:07+00:00,Khagrachhari,Khagrachhari Sadar,23.1193,91.9847,other_security_report,corroborated,0.68,2,,Elderly couple burned to death in Khagrachhari fire - The Business Standard
+40,2026-12-08T21:04:31+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,armed_clash,unverified,0.6,1,,Ambush in Rangamati: They are alive - The Daily Star
+51,2026-12-08T16:57:48+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,unverified,0.6,1,UPDF,Two UPDF members held with arms in Rangamati - Dhaka Tribune
+46,2026-12-08T07:50:45+00:00,,,,,other_security_report,unverified,0.6,1,,"Chittagong Hill Tracts sees decline in dense forests, carbon stock - Prothom Alo English"
+50,2026-12-08T05:33:57+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,armed_clash,unverified,0.6,1,,"Four days on, Dhaka races to free three hostages after Bandarban ambush - The Borderlens"
+29,2026-12-07T15:15:00+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,security_operation,unverified,0.6,1,,"Army chief visits Bandarban camp, directs continued operations against armed groups - The Business Standard"
+49,2026-12-07T13:21:25+00:00,,,,,abduction_extortion,unverified,0.6,1,KNF,Family awaits return of driver abducted by KNF - The Daily Star
+71,2026-12-07T06:33:11+00:00,,,,,security_operation,unverified,0.6,1,KNF,"Once Army-fostered, now hostile: the KNF’s rise in the CHT - The Borderlens"
+53,2026-12-04T19:46:40+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,security_operation,corroborated,0.68,2,BGB,"PCCP protests in Rangamati against killing of Army, BGB personnel in Bandarban - The Country Today"
+64,2026-12-04T18:53:28+00:00,,,,,other_security_report,corroborated,0.68,2,KNF,KNF’s rise: From ethnic rights movement to armed insurgency - The Business Standard
+55,2026-12-04T13:17:25+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,other_security_report,unverified,0.6,1,,Govt taking necessary steps over Bandarban incident: State minister - The Business Standard
+47,2026-12-04T08:00:00+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,armed_clash,corroborated,0.76,3,BGB; KNF,Bandarban attack was a ‘planned killing’: BGB chief - The Daily Star
+42,2026-12-03T16:39:17+00:00,Bandarban,Bandarban Sadar,22.1953,92.2184,armed_clash,corroborated,0.68,2,KNF,KNF gunfight leaves army personnel dead in Bandarban - Dhaka Tribune
+27,2026-12-01T08:00:00+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,other_security_report,unverified,0.6,1,,The cost of losing traditions in Rangamati - New Age BD
+57,2026-11-29T08:00:00+00:00,Rangamati,Rangamati Sadar,22.6533,92.1789,security_operation,unverified,0.6,1,BGB,"‘Suspicious drones’ spotted in Rangamati, BGB fires several rounds - New Age BD"
+43,2026-11-21T12:35:48+00:00,,,,,other_security_report,unverified,0.6,1,,Bangladesh Christians Condemn Politician's Call to Ban Missionaries from Chittagong Hill Tracts - Radio Veritas Asia
